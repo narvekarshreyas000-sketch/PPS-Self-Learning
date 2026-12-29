@@ -17,6 +17,8 @@ Assignment 1(AI Assignment):
 - Assignment 2:- `assignment2.c` - Basic File I/O (Write & Read)
 - Assignment 3:
 - `assignment3.c` - Multiple Student Records Handling via Loops
--Assignment 4:Github Version Control Verification
+  
+-Assignment 4:
+Github Version Control Verification
 -Assignment5:
 • assignment5.c -AI-commented version of Assignment 3
