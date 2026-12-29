@@ -8,7 +8,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
--**Github:
+-**Github:https://github.com/narvekarshreyas000-sketch/PPS-Self-Learning
 ## 📁 Repository Structure & Assignment 
 Assignment 1(AI Assignment):
 - `assignment1A.c` - Syntax Error Debugging
